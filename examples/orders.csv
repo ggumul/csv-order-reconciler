@@ -1,0 +1,6 @@
+order_id,customer_email,order_amount,status
+ORD-1001,alice@example.invalid,"12,000",paid
+ORD-1002,bob@example.invalid,"25,000",paid
+ORD-1003,carol@example.invalid,"22,000",paid
+ORD-1004,dan@example.invalid,"30,000",paid
+ORD-1006,frank@example.invalid,"10,000",paid

@@ -1,0 +1,25 @@
+{
+  "name": "@ggumul/csv-order-reconciler",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and library for reconciling payment and order CSV exports with EN/KO header detection.",
+  "type": "module",
+  "main": "./src/reconciler.mjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "csv-reconcile": "./bin/reconcile.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node ./bin/reconcile.mjs --payments examples/payments.csv --orders examples/orders.csv --format markdown"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ggumul/csv-order-reconciler.git"
+  },
+  "homepage": "https://ggumul.com/en/tools/csv-reconcile",
+  "keywords": ["csv", "reconciliation", "ecommerce", "payments", "cli", "zero-dependency"]
+}
