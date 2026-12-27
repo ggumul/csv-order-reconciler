@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="CSV Reconciliation Flow">
+  <rect width="880" height="220" rx="14" fill="#0b1220"/>
+  <rect x="28" y="34" width="180" height="62" rx="10" fill="#132038" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="118" y="61" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">payments.csv</text>
+  <text x="118" y="81" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">EN / KO headers + BOM</text>
+  <rect x="28" y="124" width="180" height="62" rx="10" fill="#132038" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="118" y="151" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">orders.csv</text>
+  <text x="118" y="171" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">RFC 4180 parser</text>
+  <line x1="208" y1="65" x2="278" y2="110" stroke="#64748b" stroke-width="2"/>
+  <line x1="208" y1="155" x2="278" y2="110" stroke="#64748b" stroke-width="2"/>
+  <rect x="280" y="54" width="270" height="112" rx="12" fill="#0f2530" stroke="#10b981" stroke-width="1.8"/>
+  <text x="415" y="88" text-anchor="middle" fill="#34d399" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" font-weight="700">Reconcile Engine</text>
+  <text x="415" y="112" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Column auto-detect (EN / KO)</text>
+  <text x="415" y="132" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Duplicates · Missing · Deltas</text>
+  <text x="415" y="152" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Refund status mismatches</text>
+  <line x1="550" y1="110" x2="624" y2="110" stroke="#10b981" stroke-width="2"/>
+  <polygon points="624,104 636,110 624,116" fill="#10b981"/>
+  <rect x="638" y="34" width="214" height="152" rx="12" fill="#132038" stroke="#64748b" stroke-width="1.5"/>
+  <text x="745" y="66" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">Outputs &amp; Exit Gate</text>
+  <text x="745" y="96" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Markdown Summary Table</text>
+  <text x="745" y="120" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">JSON Report (CI / Scripts)</text>
+  <text x="745" y="144" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">RFC 4180 Discrepancy CSV</text>
+  <text x="745" y="170" text-anchor="middle" fill="#38bdf8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">--strict exits 1 on mismatch</text>
+</svg>

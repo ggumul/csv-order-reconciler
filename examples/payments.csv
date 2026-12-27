@@ -1,0 +1,7 @@
+order_id,buyer_email,paid_amount,refund_status
+ORD-1001,alice@example.invalid,"12,000",paid
+ORD-1002,bob@example.invalid,"25,000",paid
+ORD-1002,bob@example.invalid,"25,000",paid
+ORD-1003,carol@example.invalid,"19,000",paid
+ORD-1004,dan@example.invalid,"30,000",refunded
+ORD-1005,eve@example.invalid,"15,000",paid
