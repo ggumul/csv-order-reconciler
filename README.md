@@ -6,8 +6,6 @@
 
 Zero-dependency Node.js CLI and library for comparing payment gateway exports against order sheets. Automatically recognizes English and Korean headers and flags missing, duplicated, mismatched, and refund-drifted rows.
 
-Try the interactive browser version with no sign-in required: **[https://lab.ggumul.com/en/tools/csv-reconcile](https://lab.ggumul.com/en/tools/csv-reconcile)**
-
 ![CSV Reconciliation Flow](./assets/architecture.svg)
 
 ## Features
@@ -55,5 +53,4 @@ npm test
 
 ## Related
 
-- Live web tool: https://lab.ggumul.com/en/tools/csv-reconcile
 - Engineering portfolio: https://ggumul.com/en/work
